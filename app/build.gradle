@@ -1,11 +1,13 @@
 apply plugin: 'com.android.application'
 
 android {
+    namespace 'com.github.tvbox.osc'
+
     compileSdkVersion 33
 
     defaultConfig {
         applicationId 'com.github.tvbox.osc'
-        targetSdkVersion 28
+        targetSdkVersion 33
         versionCode 1
         versionName '1.0.0'
         multiDexEnabled true
